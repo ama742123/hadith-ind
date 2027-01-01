@@ -1,0 +1,6 @@
+{
+  "name": "Hadith Ind",
+  "description": "Complete Islamic Quran, Hadith & Books Application",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
